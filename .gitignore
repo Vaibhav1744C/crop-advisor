@@ -1,0 +1,19 @@
+# Generated datasets (too large, regenerate with merge_and_retrain.py)
+combined_dataset.csv
+
+# Model backups
+crop_recommendation_model_backup.pkl
+
+# Cache files (auto-regenerated)
+weather_cache.json
+__pycache__/
+*.pyc
+
+# Utility/dev scripts
+read_nb.py
+generate_coords.py
+seed_coords.py
+bootstrap_coords.py
+
+# VS Code
+.vscode/
